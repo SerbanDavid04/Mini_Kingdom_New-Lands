@@ -1,0 +1,183 @@
+!Logos/logo_with_scroll
+
+Thomas van den Berg | Concept
+ | Programming
+ | Art and Animation
+ | Game Design
+
+Maarten Boot | Art and Animation
+
+Marco Bancale | Programming
+ | Game Design
+
+Amos 'ToyTree' Roddy | Music and Sound Design
+ | Additional Animation
+
+Gordon van Dyke | Game Design
+ | Production
+
+Martijn Postma | Platform Support
+
+Jóhannes Sigurðsson | Quality Assurance
+ | Graphic Assets
+
+Kelly Smith | Promotional Art
+
+Bobby Van Dyke | Trailer Production
+
+RAW FURY GAMES
+Jónas Björgvin Antonsson
+Gordon Van Dyke
+David Martinez
+Ólafur Andri Ragnarsson
+Hamza Aziz
+Karl-Magnus Troedsson
+Daniel Jonsson
+Roland Smedberg
+María Tómasdóttir
+
+WITH THE SUPPORT OF
+!Logos/NG_Logo2048 =40
+
+Many thanks to Matt Thorson
+for the ARCHER font
+
+
+VERY SPECIAL THANKS
+Alexandra Diljá Bjargardóttir
+Anton Oddur Jónasson
+David Thue
+Davide Lucchesi
+Dawid Lesznik
+Doug Scott
+Fabiën Tesselaar
+Frank Molenaar
+Gijs ten Cate
+Jan Valls Trepat
+Jesse Henning
+Johanna Rippel
+Luca Marchetti & StudioEvil
+Oliver G. Sun
+Thomas Jongstra
+Torfi Ásgeirsson
+
+
+SPECIAL THANKS
+Alexandra Mariner
+Angantýr Otto Jónasson
+Annamaria Lopa
+Camila Vieira
+Davide Bancale
+Dee Martinez
+Íris Kristín Andrésdóttir
+Jessica Van Dyke
+Joel Staaf Hästö
+Mikhail Krylov
+Monica Berglund
+Nova Van Dyke
+Reidar J. Boldevin
+René van Engelenburg
+Samuli Syvähuoko
+Sixten Van Dyke
+Thomas Bidaux
+Vera, Reina, Agaath & Marc
+
+
+SUPPORTERS & TESTERS
+Adam Mitchell
+Aleksandr Meister
+Alex
+Anders Hillestad
+Anna Friða Giudice
+Arno Veenstra
+Árni Jónsson
+Bart Cortjens
+Bjármi Árdal Bergsteinsson
+Björn Elíeser Jónsson
+CaptainMD
+Carsten van Weelden
+Chad Jenkins
+Chris Chapman
+Chris Steenhuis
+Christian Dudka
+Christian Meneghini
+CW3D
+DanielSan
+David Calvo
+David Karnå
+David Kilmer
+David Thomas
+Davide “Falconero” Persiani
+Dennis "Firun" Walter
+Dune Casu
+Egill Arnarsson
+Eric Podlaszewski
+Fabio Alessandrelli
+Felipe Marra Mendonça
+Freyr Bergsteinsson
+Giuseppe Minotti
+Guido Meijer
+Guido van Mil
+Gunnar Steinn Valgarðsson
+Guðmundur Valur Viðarsson
+Hadow Yang
+Haukur Steinn Logason
+Hrafn Þórisson
+Ingimar Guðmundsson
+Ivan Alberti
+Ívar Emilsson
+Jay Vidheecharoen
+Jacob Resler
+John Parie
+Josef Vorbeck
+Jóhann Bergþórsson
+Kenny Sun
+Landwolf
+Lauren Bradford
+Lores
+Mads
+Manuel Kerssemakers
+Marcin Surma
+Marco Di Timoteo
+Marijn Lems
+Mario Camposarcuno
+Matej "Retro" Jan
+Mathias Neukam
+Matteo Sacco
+Matthew Hodson
+Mei-Li Nieuwland
+Michel van Duijnen
+Mike Cunningham
+Mix Tobin
+Mundi Vondi
+Nando Rossi
+Oddur Snær Magnússon
+Oliver Smith
+Peter Ebbinghaus
+Petrus Johannes Eksteen
+Philipp Kapusta
+Piers Biddlestone
+Piotr Iwanicki
+Puttanesca
+Roberto Orsini
+Roberto Spina
+Robrecht Jurriaans
+Samuel Duffy
+Sander Tan
+Skymirrh
+Stephen Northcott
+Steven Cotton
+Sveinn Fannar Kristjánsson
+Sven Feuchtmueller
+Taylor Bliss
+Thijs Bastings
+Thomas van der Vaart
+Tijmen van den Heuvel
+Tim Meijerink
+Veronica Filippin
+Vignir Örn Guðmundsson
+Vilhelm Sævarsson
+Z80GameCoder
+Ævar Örn Kvaran
+Þorgeir Auðunn Karlsson
+
